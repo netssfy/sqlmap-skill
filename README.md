@@ -1,0 +1,2 @@
+# sqlmap-skill
+sqlmap skill
